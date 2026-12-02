@@ -1,4 +1,4 @@
-# Daily Planner — Full-Stack To-Do App
+we# Daily Planner — Full-Stack To-Do App
 
 A responsive daily planner built with HTML, CSS, JavaScript and a Node.js/Express backend. Tasks and projects are saved by the server in a JSON data file.
 
@@ -61,27 +61,6 @@ Do not open `public/index.html` directly or use Live Server for this full-stack 
 5. Deploy and open the Render URL.
 
 **Important storage note:** this starter stores data in `data/db.json`. A free Render web service may use an ephemeral filesystem, so local JSON-file data can be lost when the service restarts or redeploys. For reliable persistent online data, connect a managed database (for example, PostgreSQL) before relying on the deployed app for real tasks. Do not store sensitive information in this demo.
-
-## Screenshots
-
-Add screenshots after running the app:
-
-1. Create a folder named `screenshots`.
-2. Save screenshots as `screenshots/today.png`, `screenshots/projects.png` and `screenshots/report.png`.
-3. Add this section to display them:
-
-```md
-## Screenshots
-
-### Today
-![Today view](screenshots/today.png)
-
-### Projects
-![Projects view](screenshots/projects.png)
-
-### Reports
-![Reports view](screenshots/report.png)
-```
 
 ## Future improvements
 
